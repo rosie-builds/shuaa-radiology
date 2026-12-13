@@ -1,0 +1,21 @@
+{
+  "name": "shuaa-radiology",
+  "productName": "Shuaa Radiology",
+  "version": "1.0.0",
+  "description": "Radiology centre management: machine scheduling, worklist, radiologist reports, referring doctors, billing",
+  "main": "src/main/main.js",
+  "author": "Shuaa Medical Systems",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win nsis portable --x64 --publish never"
+  },
+  "dependencies": {
+    "sql.js": "^1.10.3"
+  },
+  "devDependencies": {
+    "electron": "^33.2.3",
+    "electron-builder": "^25.1.8",
+    "playwright-core": "^1.49.0"
+  }
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self'" />
+  <title>شعاع — نظام مركز الأشعة</title>
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="rail">
+      <div class="brand">
+        <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="15.5" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".35"/>
+          <circle cx="20" cy="20" r="9" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".6"/>
+          <circle cx="20" cy="20" r="2.6" fill="currentColor"/>
+          <path d="M20 1.5v7M20 31.5v7M1.5 20h7M31.5 20h7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+        <div class="brand-txt">
+          <strong data-i18n="شعاع">شعاع</strong>
+          <span data-i18n="مركز الأشعة">مركز الأشعة</span>
+        </div>
+      </div>
+      <nav class="nav" id="nav"></nav>
+      <div class="rail-foot">
+        <div class="clock" id="clock">--:--</div>
+        <div class="rail-foot-row">
+          <span class="dot-live"></span>
+          <span data-i18n="قاعدة بيانات محلية">قاعدة بيانات محلية</span>
+        </div>
+        <button class="lang-btn" id="langBtn">EN</button>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div class="tb-left">
+          <h1 id="pageTitle">—</h1>
+          <p id="pageSub" class="page-sub"></p>
+        </div>
+        <div class="tb-right">
+          <div class="date-pill" id="datePill"></div>
+          <button class="btn ghost" id="btnPrintToday" data-i18n="طباعة اليوم">طباعة اليوم</button>
+          <button class="btn primary" id="btnNewAppt">
+            <span class="plus">+</span><span data-i18n="حجز جديد">حجز جديد</span>
+          </button>
+        </div>
+      </header>
+      <section class="view" id="view"></section>
+    </main>
+  </div>
+  <div id="modalRoot"></div>
+  <div id="toastRoot" class="toasts"></div>
+
+  <script src="i18n.js"></script>
+  <script src="util.js"></script>
+  <script src="views/dashboard.js"></script>
+  <script src="views/schedule.js"></script>
+  <script src="views/worklist.js"></script>
+  <script src="views/patients.js"></script>
+  <script src="views/reports.js"></script>
+  <script src="views/doctors.js"></script>
+  <script src="views/delivery.js"></script>
+  <script src="views/invoices.js"></script>
+  <script src="views/settings.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

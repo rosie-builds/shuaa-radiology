@@ -1,0 +1,30 @@
+appId: com.shuaa.radiology
+productName: Shuaa Radiology
+copyright: Shuaa Diagnostic Imaging Centre
+directories:
+  output: dist
+  buildResources: build
+asar: true
+npmRebuild: false
+files:
+  - "src/**/*"
+  - "package.json"
+  - "node_modules/sql.js/package.json"
+  - "node_modules/sql.js/dist/**"
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+nsis:
+  artifactName: Shuaa-Radiology-Setup-${version}-x64.${ext}
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Shuaa Radiology
+portable:
+  artifactName: Shuaa-Radiology-Portable-${version}-x64.${ext}
